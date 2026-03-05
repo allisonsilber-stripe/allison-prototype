@@ -3,16 +3,37 @@ import { Link } from 'react-router-dom'
 const prototypes = [
   {
     id: 1,
+    name: 'Stripe Connected Account Onboarding',
+    description: 'Complete 8-step onboarding flow with country selection, business type, ID upload with OCR, contact details, SSN verification, bank account linking, and summary',
+    path: '/onboarding/country',
+    status: 'Active'
+  },
+  {
+    id: 2,
+    name: 'Review Queue',
+    description: 'Risk management review queue with fraud, compliance, and radar tabs. Supports assignment, notes, queue construction, automation, and bulk communications',
+    path: '/review-queue',
+    status: 'Active'
+  },
+  {
+    id: 3,
     name: 'Prototype 1',
     description: 'A simple card-based layout demo',
     path: '/prototype1',
     status: 'Active'
   },
   {
-    id: 2,
+    id: 4,
     name: 'Prototype 2',
     description: 'A form and input elements demo',
     path: '/prototype2',
+    status: 'Active'
+  },
+  {
+    id: 5,
+    name: 'Stripe Checkout',
+    description: 'Two-column checkout page with Stripe Elements — order summary, billing address, card input, promo codes, and simulated payment flow',
+    path: '/checkout',
     status: 'Active'
   }
 ]
